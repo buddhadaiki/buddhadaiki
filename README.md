@@ -1,16 +1,26 @@
-## Hi there 👋
+**`Software Engineering student and passionate about technology - Developer in development`**  
 
-<!--
-**buddhadaiki/buddhadaiki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 20-year-old technology enthusiast from Juiz de Fora, Minas Gerais, Brazil.
+Improving my skills is my goal.
 
-Here are some ideas to get you started:
+### 🧰 Languages & Tools 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actually, using this tools:
+
+<img align="left" alt="Python" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+<img align="left" alt="Linux" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
+<img align="left" alt="Git" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+<img align="left" alt="GitHub" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+<br/>
+
+<br/>
+<br/>
+
+### 📊 Stats
+
+<p>
+  <img 
+    align="left" 
+    height="200" 
+    src="https://github-readme-stats.vercel.app/api?username=buddhadaiki&show_icons=true&theme=gruvbox"
+  />
