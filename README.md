@@ -16,12 +16,3 @@ Actually, using this tools:
 
 <br/>
 <br/>
-
-### 📊 Stats
-
-<p>
-  <img 
-    align="left" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api?username=buddhadaiki&show_icons=true&theme=gruvbox"
-  />
