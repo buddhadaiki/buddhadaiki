@@ -5,6 +5,8 @@ I'm a 21-year-old Software Engineering student from Juiz de Fora, Minas Gerais, 
 I'm currently building my foundation as a developer, improving my skills through projects, studies, and constant practice.
 My main interests include software development, automation, Linux, cybersecurity, and building useful tools that solve real problems.
 
+Some of my current work is developed in private repositories, including internal and business-oriented projects that are not publicly available on GitHub.
+
 ### 🧰 Languages & Tools
 
 Currently learning and building with:
@@ -24,14 +26,15 @@ Currently learning and building with:
 <br/>
 <br/>
 
-### Current Focus
+### 📌 Current Focus
 
 * Improving my programming logic and software engineering fundamentals
 * Building projects with Python, Java, JavaScript, and Spring Boot
+* Working on private/internal projects for real-world business needs
 * Studying Linux, Git, automation, and cybersecurity
 * Turning ideas into practical tools and real-world solutions
 
-### About my journey
+### 🚀 About my journey
 
 I'm still developing my skills, but I believe consistency beats speed.
 Every project, bug, refactor, and late-night debugging session is part of the process.
