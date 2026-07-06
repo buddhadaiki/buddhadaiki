@@ -5,7 +5,7 @@ I'm a 21-year-old Software Engineering student from Juiz de Fora, Minas Gerais, 
 I'm currently building my foundation as a developer, improving my skills through projects, studies, and constant practice.
 My main interests include software development, automation, Linux, cybersecurity, and building useful tools that solve real problems.
 
-Some of my current work is developed in private repositories, including internal and business-oriented projects that are not publicly available on GitHub.
+Most of my current development work happens in private repositories, focused on internal tools, automation, and business solutions
 
 ### 🧰 Languages & Tools
 
